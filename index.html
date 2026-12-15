@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fab Gentleman, Cloth Merchants and Custom Tailoring, Srinagar</title>
+<meta name="claude:search" content="Website for Fab Gentleman (Sultan Buch & Sons, since 1901), cloth merchants and custom tailors in Gopi Nath Bazar, Srinagar, Kashmir. Visitors browse suiting fabrics and suits, order or enquire on WhatsApp, call the shop, and get directions. Deep blue and saffron look, like a boutique catalogue.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f3ea;--surface:#fffdf7;--ink:#14213a;--muted:#5b6478;--accent:#c8791a;--accent-ink:#ffffff;--line:#e2dccb;--hero:#14213a;--hero-ink:#f7f3ea;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1626;--surface:#16213a;--ink:#f1ecde;--muted:#a3adc2;--accent:#e39a3b;--accent-ink:#1a1204;--line:#2a3857;--hero:#0a111f;--hero-ink:#f1ecde;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1626;--surface:#16213a;--ink:#f1ecde;--muted:#a3adc2;--accent:#e39a3b;--accent-ink:#1a1204;--line:#2a3857;--hero:#0a111f;--hero-ink:#f1ecde;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Mulish,system-ui,sans-serif}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.hero{background:var(--hero);color:var(--hero-ink);padding:56px 0 48px}
+.hero h1{font:700 clamp(44px,12vw,84px)/1 "Cormorant Garamond",Georgia,serif;margin:0 0 12px;letter-spacing:.01em}
+.hero p{margin:0 0 24px;max-width:34ch;font-size:18px;opacity:.9}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink);cursor:pointer;font-family:inherit;font-size:16px}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+section{padding:44px 0}
+h2{font:700 34px/1.15 "Cormorant Garamond",Georgia,serif;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 20px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:16px}
+.tab{flex:none;padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:600 15px Mulish,sans-serif;cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.sw{height:120px}
+.item div.b{padding:14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.item h3{margin:0;font:700 22px/1.2 "Cormorant Garamond",Georgia,serif}
+.item p{margin:0;color:var(--muted);font-size:14px;flex:1}
+.item .btn{margin-top:10px;text-align:center;padding:10px 14px;font-size:15px}
+.loc{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.loc dl{margin:0 0 20px;display:grid;grid-template-columns:auto 1fr;gap:8px 16px}
+.loc dt{font-weight:700}.loc dd{margin:0;color:var(--muted)}
+footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+<h1>Fab Gentleman</h1>
+<p>Cloth merchants since 1901. Wedding suit fabrics, readymade suits and custom tailoring, with suits stitched within 24 hours.</p>
+<div class="btns">
+<a class="btn" href="#shop">Browse clothes</a>
+<a class="btn ghost" href="#visit">Find the shop</a>
+</div>
+</div>
+</header>
+
+<main>
+<section id="shop">
+<div class="wrap">
+<h2>Fabrics, suits and tailoring</h2>
+<p class="sub">Tap Order on WhatsApp and we will reply with options and price.</p>
+<div class="tabs" id="tabs"></div>
+<div class="grid" id="grid"></div>
+</div>
+</section>
+
+<section id="visit" class="loc">
+<div class="wrap">
+<h2>Visit the shop</h2>
+<p class="sub">Come try things on, or ask us to send them to you.</p>
+<dl>
+<dt>Address</dt><dd>Opposite Srinagar Times Office, Gopi Nath Bazar, Srinagar</dd>
+<dt>Phone</dt><dd>+91 6005447521</dd>
+<dt>About</dt><dd>Sultan Buch &amp; Sons, since 1901</dd>
+</dl>
+<div class="btns">
+<a class="btn" id="dir" href="#" target="_blank" rel="noopener">Get directions</a>
+<a class="btn ghost" style="color:var(--ink)" id="wa" href="#" target="_blank" rel="noopener">Message on WhatsApp</a>
+<a class="btn ghost" style="color:var(--ink)" href="tel:+916005447521">Call the shop</a>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="wrap">© Fab Gentleman, Sultan Buch &amp; Sons, Srinagar</div></footer>
+
+<script>
+// Change this to the shop's WhatsApp number: country code + number, no + or spaces
+var PHONE = "916005447521";
+var ITEMS = [
+ {n:"Raymond suiting",c:"Fabrics",d:"Fine suit and trouser fabric.",col:"#2b3a55"},
+ {n:"Reid & Taylor suiting",c:"Fabrics",d:"Premium wool suiting.",col:"#4a4a52"},
+ {n:"OCM fabrics",c:"Fabrics",d:"Warm woollens for Kashmir winters.",col:"#7a5a3a"},
+ {n:"DIGJAM fabrics",c:"Fabrics",d:"Suiting for daily and formal wear.",col:"#5d6e63"},
+ {n:"Wedding suit material",c:"Suits",d:"Dress materials for the groom and family.",col:"#1f2a44"},
+ {n:"Readymade suits",c:"Suits",d:"Ready to wear, many sizes.",col:"#3a3a42"},
+ {n:"Custom tailoring",c:"Tailoring",d:"Suits made to your measurements.",col:"#c8791a"},
+ {n:"24 hour stitching",c:"Tailoring",d:"Suits stitched within 24 hours.",col:"#8a3a2a"}
+];
+var cats = ["All"].concat(ITEMS.map(function(i){return i.c}).filter(function(v,i,a){return a.indexOf(v)===i}));
+var cur = "All";
+function wa(msg){return "https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg)}
+function render(){
+ var t=document.getElementById("tabs");t.innerHTML="";
+ cats.forEach(function(c){
+  var b=document.createElement("button");b.className="tab";b.textContent=c;
+  b.setAttribute("aria-pressed",c===cur);
+  b.onclick=function(){cur=c;render()};t.appendChild(b);
+ });
+ var g=document.getElementById("grid");g.innerHTML="";
+ ITEMS.filter(function(i){return cur==="All"||i.c===cur}).forEach(function(i){
+  var e=document.createElement("article");e.className="item";
+  e.innerHTML='<div class="sw" style="background:'+i.col+'"></div><div class="b"><h3></h3><p></p><a class="btn" target="_blank" rel="noopener">Order on WhatsApp</a></div>';
+  e.querySelector("h3").textContent=i.n;e.querySelector("p").textContent=i.d;
+  e.querySelector("a").href=wa("Hello Fab Gentleman, I want to order: "+i.n+". Please share options and price.");
+  g.appendChild(e);
+ });
+}
+render();
+document.getElementById("wa").href=wa("Hello Fab Gentleman, I have a question.");
+document.getElementById("dir").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("Fab Gentleman Gopi Nath Bazar Srinagar");
+</script>
+</body>
+</html>
